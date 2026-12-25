@@ -1,0 +1,5 @@
+maxapi-python
+python-dotenv
+aiohttp-socks
+telethon
+python-socks[asyncio]

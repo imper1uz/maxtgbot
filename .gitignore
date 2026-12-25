@@ -1,0 +1,13 @@
+.env
+cache/
+*.db
+*.session
+venv/
+__pycache__/
+*.py[cod]
+*.bak
+*.log
+*.save
+*.save.*
+backup_before_patch_*/
+paused.conf

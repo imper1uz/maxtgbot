@@ -1,0 +1,16 @@
+[Unit]
+Description=Приёмник видео из браузера (web.max.ru) -> Telegram
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=evgen
+WorkingDirectory=/home/evgen/vidosmaxbot
+ExecStart=/home/evgen/vidosmaxbot/venv/bin/python /home/evgen/vidosmaxbot/receiver.py
+Environment=PYTHONUNBUFFERED=1
+Restart=always
+RestartSec=10
+
+[Install]
+WantedBy=multi-user.target
